@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="uz">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MIRA STORE | Premium Store</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg bg-white sticky-top border-bottom py-3">
+      <div class="container">
+        <a class="navbar-brand fw-bold fs-2 text-dark m-0" href="#"
+          >MIRA<span class="fw-light text-secondary">STORE</span></a
+        >
+
+        <div class="d-none d-lg-flex gap-4 mx-auto">
+          <a
+            href="#"
+            class="text-decoration-none text-dark fw-bold small text-uppercase"
+            >Texnikalar</a
+          >
+          <a
+            href="#"
+            class="text-decoration-none text-dark fw-bold small text-uppercase"
+            >Kiyimlar</a
+          >
+          <a
+            href="#"
+            class="text-decoration-none text-dark fw-bold small text-uppercase"
+            >Maishiy</a
+          >
+        </div>
+
+        <div class="d-flex align-items-center gap-2 gap-md-3">
+          <div class="input-group d-none d-md-flex" style="width: 250px">
+            <input
+              type="text"
+              class="form-control border-0 bg-light rounded-pill-start ps-3"
+              placeholder="Qidirish..."
+            />
+            <button class="btn btn-dark rounded-pill-end px-3">
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+          </div>
+          <div class="d-flex gap-3 fs-5 position-relative ms-2">
+            <i class="fa-regular fa-heart cursor-pointer"
+              ><span
+                class="badge rounded-pill bg-danger position-absolute top-0 start-100 translate-middle"
+                style="font-size: 10px"
+                >0</span
+              ></i
+            >
+            <i class="fa-solid fa-bag-shopping cursor-pointer"
+              ><span
+                id="cart-count"
+                class="badge rounded-pill bg-danger position-absolute top-0 start-100 translate-middle"
+                style="font-size: 10px"
+                >0</span
+              ></i
+            >
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <div class="container mt-5">
+      <h2 class="fw-bold mb-4">TOP TEXNIKALAR</h2>
+      <div id="tech-container" class="row g-3 g-md-4"></div>
+
+      <h2 class="fw-bold mb-4 mt-5">YANGI KIYIMLAR</h2>
+      <div id="clothing-container" class="row g-3 g-md-4 mb-5"></div>
+    </div>
+
+    <div
+      class="modal fade"
+      id="prankModal"
+      tabindex="-1"
+      aria-hidden="true"
+      data-bs-backdrop="static"
+    >
+      <div class="modal-dialog modal-dialog-centered mx-3 mx-sm-auto">
+        <div
+          class="modal-content border-0 shadow-lg"
+          style="border-radius: 25px"
+        >
+          <div class="modal-body text-center p-4 p-md-5">
+            <i
+              class="fa-solid fa-triangle-exclamation text-danger fs-1 mb-4"
+            ></i>
+            <h2 class="fw-bold text-dark">TABRIKLAYMIZ! 🎉</h2>
+            <p class="text-muted small">
+              Buyurtmangiz tizimda muvaffaqiyatli band qilindi.
+            </p>
+
+            <div
+              class="alert alert-danger border-0 py-3 shadow-sm my-4"
+              style="background-color: #fff5f5"
+            >
+              <h5 class="m-0 fw-bold text-danger">
+                DIQQAT: Sizning nomingizga <br />
+                <span class="fs-2">5 000 000 SO'M</span> <br />
+                miqdorida onlayn kredit olindi! 💸
+              </h5>
+            </div>
+
+            <p class="small text-secondary mb-4">
+              To'lov muddati: 24 soat. To'lanmasa, ma'lumotlaringiz IIBga
+              yuboriladi!
+            </p>
+            <button
+              type="button"
+              class="btn btn-dark w-100 rounded-pill py-3 fw-bold shadow"
+              data-bs-dismiss="modal"
+            >
+              VAY BO'LDI, TUSHUNDIM!
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
